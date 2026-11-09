@@ -66,11 +66,11 @@ export default function About() {
             </h3>
 
             <p>
-              Sou Desenvolvedor Full Stack Python, gosto de transformar problemas em soluções de software bem estruturadas, buscando escrever código organizado, modular e de fácil manutenção.
+              Sou desenvolvedor Front-end e Full Stack, com foco em interfaces acessíveis, responsivas e fáceis de usar. Atualmente atuo como voluntário na Lacrei Saúde, plataforma que promove acesso inclusivo à saúde. Lá, evoluo interfaces em React, Next.js e TypeScript, corrijo barreiras de acessibilidade seguindo as diretrizes WCAG e trabalho junto com Front-end, Back-end, QA e liderança técnica.
             </p>
 
             <p>
-              Tenho especial interesse pelo ecossistema Python e por tecnologias que fazem parte do desenvolvimento de aplicações modernas, desde a construção de APIs até bancos de dados, estratégia de desenvolvimento Mobile First, containers, testes, CI/CD e infraestrutura.
+              No Full Stack, desenvolvi o Crônicas, uma aplicação web com Next.js, TypeScript, FastAPI e PostgreSQL, com autenticação, testes automatizados e pipeline de CI/CD. Antes de migrar para tecnologia, acumulei mais de 10 anos de experiência em Planejamento e Controle de Produção (PCP), trabalhando com indicadores, análise de processos, planejamento e melhoria contínua. Essa trajetória contribuiu para minha capacidade de analisar problemas, organizar atividades e buscar soluções.
             </p>
 
             <div className={styles.focus}>
