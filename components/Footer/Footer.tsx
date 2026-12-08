@@ -48,7 +48,7 @@ export default function Footer() {
 
                     <div className={styles.socials}>
                         <a
-                            href="https://github.com/BigodeMarine"
+                            href="https://github.com/EdsonLGPortela"
                             target="_blank"
                             rel="noreferrer"
                             aria-label="GitHub"
