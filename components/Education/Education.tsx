@@ -16,7 +16,7 @@ const educationItems = [
   {
     icon: BookOpen,
     period: "2024 — 2026",
-    title: "Curso Livre Profissional, Desenvolvimento Full Stack Python",
+    title: "Desenvolvedor Full Stack Python",
     institution: "EBAC - Escola Britânica de Artes Criativas e Tecnologia",
     description:
       "Formação voltada ao desenvolvimento de software, fundamentos de programação, engenharia de software e banco de dados. Capacitado para atuar em todo o ciclo de criação de aplicações web, do design da interface à lógica de back-end em Python.",
